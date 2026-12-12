@@ -26,7 +26,7 @@ home: true
 
 <nav class="section-menu" aria-label="Browse sections" data-section-menu>
   <a href="#research" data-section-link>Research</a>
-  <a href="https://moises-mata.com/CV">CV</a>
+  <a href="/CV/">CV</a>
   <a href="#blog" data-section-link>Blog</a>
   <a href="#fun" data-section-link>Fun</a>
 </nav>
